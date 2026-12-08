@@ -1,9 +1,29 @@
+# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+
+# 로컬 실행·검사용 DB
+*.db
+
+# 가상환경
 .venv/
 venv/
+
+# 환경변수·비밀값 (DB 비밀번호 등)
+.env
+.env.*
+
+# 에디터·OS
 .DS_Store
 .vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# 도구가 만든 폴더
+.bkit/
+.claude/
+
 # 학생 배포용 공개 저장소라면 주석 해제 (정답 제외)
 # labs/instructor/
 # lesson_plan/fastapi_lesson_instructor.html
